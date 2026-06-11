@@ -1,0 +1,16 @@
+# Python build artifacts
+__pycache__/
+*.pyc
+
+# Environment and configuration files
+.env
+settings.env
+
+# Large model files
+models/
+*.task
+*.pt
+
+# Project outputs
+output/
+*.csv
